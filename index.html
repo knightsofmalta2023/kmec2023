@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10172e">
+<meta name="description" content="Knights of Malta Eagles Club TFOE (PE), established 1979. Service, Brotherhood and Unity.">
+<title>Knights of Malta Eagles Club | TFOE (PE)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#10172e;--red:#a90f20;--gold:#e8bd62;--ink:#20263a;--muted:#667085}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;color:var(--ink);font:16px/1.7 Montserrat,Arial,sans-serif}
+.top{background:#090f20;color:#f5d98e;text-align:center;padding:8px;letter-spacing:.22em;font-size:.72rem;font-weight:800}
+header{position:sticky;top:0;z-index:5;background:#fffffff5;box-shadow:0 3px 20px #11182712}.nav{max-width:1180px;margin:auto;padding:10px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand img{width:62px;height:44px;object-fit:cover;border-radius:4px}.brand b{display:block;color:var(--navy);font:700 .9rem Cinzel,serif}.brand small{display:block;color:#737b8c;font-size:.68rem;letter-spacing:.08em}
+nav{display:flex;gap:22px;align-items:center}nav a{font-size:.76rem;font-weight:800;text-decoration:none;color:#26304a}nav a:hover{color:var(--red)}.cta{background:var(--red);color:white;padding:10px 14px;border-radius:3px}
+.menu{display:none;background:white;border:1px solid #ddd;padding:8px 12px;border-radius:4px;font-weight:bold}
+.hero{min-height:690px;display:grid;place-items:center;text-align:center;color:white;padding:90px 22px;position:relative;background:linear-gradient(110deg,#060c1ec7,#080f22a1 55%,#060c1ed1),url('assets/knights-of-malta-eagles-banner.png') center/cover no-repeat}
+.hero:after{content:"";position:absolute;inset:14px;border:1px solid #e8bd6299;pointer-events:none}.inner{max-width:950px;position:relative}.kicker,.tag{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:var(--gold)}
+h1,h2,h3{font-family:Cinzel,Georgia,serif}h1{font-size:clamp(2.4rem,6vw,5rem);line-height:1.12;margin:18px 0;text-shadow:0 4px 20px #000b}.subtitle{font-size:1.2rem;font-weight:700}.motto{font:700 1.4rem Cinzel,serif;color:#ffdf91;letter-spacing:.08em;margin:20px 0 30px}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn{display:inline-block;text-decoration:none;padding:13px 22px;font-size:.77rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:3px}.gold{background:linear-gradient(135deg,#f6d98d,#d7a640);color:#171717}.outline{border:1px solid #fff9;color:white;background:#ffffff12}
+section{padding:78px 22px}.wrap{max-width:1100px;margin:auto}.tag{color:var(--red)}h2{font-size:clamp(1.9rem,3.5vw,2.8rem);line-height:1.2;color:var(--navy);margin:10px 0 16px}.lead{max-width:760px;color:#596277}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.banner{padding:10px;background:#fffaf0;border:1px solid #ead8a8;box-shadow:0 18px 45px #18213c18}.banner img{width:100%;display:block}
+.facts{display:flex;gap:24px;margin-top:24px}.fact{border-left:3px solid var(--gold);padding-left:12px}.fact strong{display:block;color:var(--navy);font:700 1.2rem Cinzel,serif}.fact span{font-size:.7rem;color:var(--muted);font-weight:700}
+.values{background:#f5f6fa}.center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}.card{background:white;border:1px solid #e7e9ef;border-top:4px solid var(--gold);padding:28px 24px}.symbol{font-size:1.8rem}.card h3{color:var(--navy);margin:8px 0}.card p,.info p{color:#626b7e;margin:0;font-size:.92rem}
+.history{background:linear-gradient(120deg,#10172e,#1c2d55);color:white}.history h2{color:white}.history .tag{color:var(--gold)}.history .lead{color:#d9dfed}.yearbox{max-width:760px;margin:26px auto 0;border:1px solid #d9b45e88;padding:24px}.year{font:800 3rem Cinzel,serif;color:var(--gold)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}.info{padding:24px;border:1px solid #e6e8ee;border-radius:4px}.info h3{color:var(--navy);margin:0 0 8px}
+.join{background:linear-gradient(120deg,#8e0d1b,#b91d2a);color:white;text-align:center}.join h2{color:white}.join .tag{color:#ffe09a}.join p{max-width:700px;margin:0 auto 24px;color:#ffedf0}
+footer{background:#090f20;color:#bfc7d8;text-align:center;padding:28px 18px;font-size:.78rem}footer strong{font:700 .95rem Cinzel,serif;color:var(--gold)}footer .motto{font-size:.85rem;margin:6px}
+@media(max-width:760px){.nav{flex-wrap:wrap}.menu{display:block}nav{display:none;order:3;width:100%;flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:11px 4px;border-top:1px solid #eee}.cta{text-align:center}.hero{min-height:590px}.about,.grid2{grid-template-columns:1fr}.cards{grid-template-columns:1fr}section{padding:62px 20px}.brand b{font-size:.78rem}}
+</style></head>
+<body>
+<div class="top">SERVICE &nbsp; • &nbsp; BROTHERHOOD &nbsp; • &nbsp; UNITY</div>
+<header><div class="nav">
+<a class="brand" href="#home"><img src="assets/knights-of-malta-eagles-banner.png" alt="Knights of Malta Eagles banner"><span><b>Knights of Malta Eagles Club</b><small>TFOE (PE) · ESTABLISHED 1979</small></span></a>
+<button class="menu" id="menu" aria-expanded="false" aria-controls="navlinks">MENU ☰</button>
+<nav id="navlinks"><a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#values">OUR VALUES</a><a href="#history">HISTORY</a><a class="cta" href="#contact">CONTACT</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="inner"><div class="kicker">The Fraternal Order of Eagles · Philippine Eagles</div>
+<h1>Knights of Malta<br>Eagles Club</h1><div class="subtitle">TFOE (PE) &nbsp; | &nbsp; Established 1979</div>
+<div class="motto">Service Through Strong Brotherhood</div>
+<div class="actions"><a class="btn gold" href="https://www.facebook.com/groups/6519621568099402/" target="_blank" rel="noopener">Visit Our Facebook Group</a><a class="btn outline" href="#about">Discover Our Club</a></div></div></section>
+<section id="about"><div class="wrap about"><div><div class="tag">Welcome</div><h2>United in Service and Brotherhood</h2>
+<p class="lead">Welcome to the online home of the <strong>Knights of Malta Eagles Club TFOE (PE)</strong>.</p>
+<p class="lead">Our club identity is expressed through the values of service, strong brotherhood, and unity. We stand together in a spirit of fellowship and commitment to serving others.</p>
+<div class="facts"><div class="fact"><strong>1979</strong><span>YEAR ESTABLISHED</span></div><div class="fact"><strong>TFOE (PE)</strong><span>CLUB AFFILIATION</span></div></div></div>
+<div class="banner"><img src="assets/knights-of-malta-eagles-banner.png" alt="Official Knights of Malta Eagles Club banner"></div></div></section>
+<section class="values" id="values"><div class="wrap center"><div class="tag">What We Stand For</div><h2>Our Guiding Values</h2><p class="lead">The principles at the heart of the Knights of Malta Eagles Club.</p>
+<div class="cards"><article class="card"><div class="symbol">🤝</div><h3>Service</h3><p>Serving with compassion, generosity, and a commitment to making a positive difference in the community.</p></article>
+<article class="card"><div class="symbol">🛡️</div><h3>Brotherhood</h3><p>Building lasting bonds through mutual respect, fellowship, loyalty, and support for one another.</p></article>
+<article class="card"><div class="symbol">🦅</div><h3>Unity</h3><p>Standing together with a shared purpose and working as one toward meaningful goals.</p></article></div></div></section>
+<section class="history" id="history"><div class="wrap center"><div class="tag">Our Heritage</div><h2>A Legacy Since 1979</h2><p class="lead">The Knights of Malta Eagles Club proudly displays 1979 as its establishment year.</p><div class="yearbox"><div class="year">1979</div><strong>KNIGHTS OF MALTA EAGLES CLUB</strong><br>TFOE (PE)</div></div></section>
+<section id="community"><div class="wrap"><div class="tag">Club Community</div><h2>Growing Together as One</h2><p class="lead">This website can serve as a central place for club updates and community information. Official details can be added when confirmed by the club.</p>
+<div class="grid2"><div class="info"><h3>Club Officers & Members</h3><p>Approved officer names, member details, and roles can be published here once supplied.</p></div><div class="info"><h3>Events & Announcements</h3><p>Upcoming gatherings, activities, and official announcements can be shared through the club's Facebook group.</p></div><div class="info"><h3>Photo Gallery</h3><p>Club celebrations, meetings, and service activities can be featured as photographs become available.</p></div><div class="info"><h3>Community Service</h3><p>Stories and details of service initiatives can be added to highlight the club's work.</p></div></div></div></section>
+<section class="join" id="contact"><div class="wrap"><div class="tag">Stay Connected</div><h2>Connect with the Knights of Malta Eagles Club</h2><p>For club news, updates, announcements, and community conversations, visit our Facebook group.</p><a class="btn gold" href="https://www.facebook.com/groups/6519621568099402/" target="_blank" rel="noopener">Visit Our Facebook Group ↗</a></div></section>
+</main><footer><strong>KNIGHTS OF MALTA EAGLES CLUB</strong><br>TFOE (PE) · ESTABLISHED 1979<div class="motto">SERVICE • BROTHERHOOD • UNITY</div><p>© <span id="year"></span> Knights of Malta Eagles Club. All rights reserved.</p></footer>
+<script>const b=document.getElementById('menu'),n=document.getElementById('navlinks');b.addEventListener('click',()=>{let o=n.classList.toggle('open');b.setAttribute('aria-expanded',String(o))});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');b.setAttribute('aria-expanded','false')}));document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
